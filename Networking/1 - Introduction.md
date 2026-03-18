@@ -88,7 +88,7 @@ provides a dedicated link between two devices. The entire capacity of the link i
 **Multipoint**
 A multipoint (also called multidrop) connection is one in which more than two specific devices share a single link.
 
-![[Pasted image 20260317160830.png]]
+![Pasted image 20260317160830](images/Pasted%20image%2020260317160830.png)
 
 > [!NOTE]
 > In a multipoint environment, the capacity of the channel is shared, either spatially or temporally. If several devices can use the link simultaneously, it is a spatially shared connection. If users must take turns, it is a timeshared connection.
@@ -117,11 +117,11 @@ Mathematically, we need n - 1 links to connect a node to all other members of th
 - **Limited Practical Implementation:** Due to its cost and complexity, it is usually reserved for critical infrastructure, such as regional telephone office backbones, rather than general LANs.
 
 
-![[Pasted image 20260317163022.png]]
+![Pasted image 20260317163022](images/Pasted%20image%2020260317163022.png)
 ##### Star Topology (point to point)
 each device has a dedicated point-to-point link only to a central controller, usually called a hub. The devices are not directly linked to one another. If one device wants to send data to another, it sends the data to the controller, which then relays the data to the other connected device
 
-![[Pasted image 20260317163057.png]]
+![Pasted image 20260317163057](images/Pasted%20image%2020260317163057.png)
 
  **Advantages**
 
@@ -140,7 +140,7 @@ each device has a dedicated point-to-point link only to a central controller, us
 
 A bus topology, unlike mesh and start topologies, is multipoint. One long cable acts as a backbone to link all the devices in a network.
 
-![[Pasted image 20260317163511.png]]
+![Pasted image 20260317163511](images/Pasted%20image%2020260317163511.png)
 
 Nodes are connected to the bus cable by drop lines (connect the device and the main cable ) and taps. A tab is hardware connector that splices into the backbone to create a metallic contact. As signals travel, energy is lost as heat, causing the signal to weaken over distance. As a result, there are strict physical limits on the **total number of taps** allowed and the **maximum distance** between them.
 
@@ -159,7 +159,7 @@ Nodes are connected to the bus cable by drop lines (connect the device and the m
 Ring Topology 
 In a ring topology, each device has a dedicated point-to-point connection with only the two devices on either side of it.
 
-![[Pasted image 20260317164433.png]]
+![Pasted image 20260317164433](images/Pasted%20image%2020260317164433.png)
 **Advantages**
 - **Easy Installation and Scaling:** Each node only connects to its immediate neighbors. 
 - **Simplified Fault Isolation:** Since signals circulate constantly, a device that fails to receive a signal within a set timeframe can trigger an **alarm** 
